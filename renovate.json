@@ -6,5 +6,14 @@
   ],
   "ignorePresets": [
     "github>nics-dp/meta:renovate-gomod-tidy"
+  ],
+  "packageRules": [
+    {
+      "description": "No lint or test runs on dependency PRs in this repository, so they stay manual until the org ci-gate check exists",
+      "matchPackageNames": [
+        "*"
+      ],
+      "automerge": false
+    }
   ]
 }
